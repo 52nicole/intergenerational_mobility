@@ -1,0 +1,26 @@
+\begin{table}[htbp]
+    \centering
+    \caption{Out-of-Fold Performance Metrics of Nuisance Models (3-Fold Household-Clustered CV)}
+    \label{tab:dml_nuisance_perf}
+    \begin{small}
+    \begin{tabular}{l ccc ccc}
+        \toprule
+        & \multicolumn{3}{c}{\textbf{Outcome Model ($Y$: Gymnasium)}} & \multicolumn{3}{c}{\textbf{Propensity Model ($T$: Treatment)}} \\
+        \cmidrule(lr){2-4} \cmidrule(lr){5-7}
+        \textbf{Comparison} & \textbf{RMSE} & \textbf{$R^2$} & \textbf{Brier} & \textbf{Accuracy} & \textbf{ROC-AUC} & \textbf{LogLoss} \\
+        \midrule
+        Father vs. Low: Vocational & 0.448 & 0.140 & 0.201 & 0.840 & 0.841 & 0.364 \\
+        Father vs. Low: High school & 0.458 & 0.154 & 0.210 & 0.807 & 0.865 & 0.444 \\
+        Father vs. Low: University & 0.425 & 0.223 & 0.181 & 0.895 & 0.943 & 0.274 \\
+        Mother vs. Low: Vocational & 0.448 & 0.143 & 0.201 & 0.844 & 0.850 & 0.364 \\
+        Mother vs. Low: High school & 0.456 & 0.167 & 0.208 & 0.820 & 0.877 & 0.418 \\
+        Mother vs. Low: University & 0.422 & 0.253 & 0.178 & 0.886 & 0.950 & 0.279 \\
+        \bottomrule
+    \end{tabular}
+    \end{small}
+    \vspace{4pt}
+    \begin{minipage}{\linewidth}
+        \footnotesize
+        \textit{Notes:} Out-of-fold performance measures obtained via 3-fold cross-validation clustered at the household level (\texttt{idhh}). Outcome models ($Y$) are Random Forest Regressors; propensity score models ($T$) are Random Forest Classifiers.
+    \end{minipage}
+\end{table}

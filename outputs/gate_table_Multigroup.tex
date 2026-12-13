@@ -1,0 +1,53 @@
+\begin{landscape}
+    \begin{table}[p]
+        \centering
+        \caption{Causal Forest DML Group Average Treatment Effects (GATEs) on \textit{Gymnasium} Attendance (in Percentage Points)}
+        \label{tab:gates_gymnasium}
+        
+        \resizebox{\linewidth}{!}{%
+            \begin{tabular}{l cc cc cc cc cc cc cc}
+                \toprule
+                & \multicolumn{2}{c}{\textbf{Ref.: German}} & \multicolumn{2}{c}{\textbf{EU}} & \multicolumn{2}{c}{\textbf{Resettler}} & \multicolumn{2}{c}{\textbf{Turkey}} & \multicolumn{2}{c}{\textbf{Ex-Yugoslavia}} & \multicolumn{2}{c}{\textbf{MENA}} & \multicolumn{2}{c}{\textbf{Other Non-EU}} \\
+                \cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(lr){8-9} \cmidrule(lr){10-11} \cmidrule(lr){12-13} \cmidrule(lr){14-15}
+                \textbf{Treatment (vs. Low Edu)} & \textbf{Boy} & \textbf{Girl} & \textbf{Boy} & \textbf{Girl} & \textbf{Boy} & \textbf{Girl} & \textbf{Boy} & \textbf{Girl} & \textbf{Boy} & \textbf{Girl} & \textbf{Boy} & \textbf{Girl} & \textbf{Boy} & \textbf{Girl} \\
+                \midrule
+                Father -- Vocational & 11.3*** & 13.8*** & 12.7** & 3.4 & 11.0** & 11.9** & 5.3 & 11.0** & 6.0 & 8.7 & -4.3 & 1.6 & 9.1*** & 7.0*** \\
+                & (2.1) & (2.0) & (6.2) & (6.8) & (4.5) & (4.8) & (4.1) & (4.8) & (4.8) & (5.7) & (5.5) & (5.6) & (2.4) & (2.5) \\
+                & \textit{[Ref.]} & [+2.5] & [+1.4] & [-9.3] & [-0.3] & [+0.9] & [-6.0] & [+5.7] & [-5.3] & [+2.7] & [-15.6***] & [+5.8] & [-2.2] & [-2.0] \\[5pt]
+                Father -- High school & 25.0*** & 24.7*** & 31.4*** & 12.6 & 21.3*** & 22.8*** & 22.2*** & 21.6*** & 6.2 & 12.8* & 20.5*** & 4.8 & 23.1*** & 18.2*** \\
+                & (1.9) & (2.0) & (7.8) & (8.4) & (5.1) & (5.2) & (7.1) & (5.9) & (6.6) & (7.2) & (6.7) & (7.1) & (3.0) & (3.0) \\
+                & \textit{[Ref.]} & [-0.3] & [+6.4] & [-18.8*] & [-3.7] & [+1.5] & [-2.8] & [-0.6] & [-18.8***] & [+6.6] & [-4.5] & [-15.7*] & [-1.9] & [-4.9] \\[5pt]
+                Father -- University & 36.1*** & 36.6*** & 36.8*** & 16.1** & 33.7*** & 24.3*** & 23.6** & 20.1*** & 33.8*** & 27.1*** & 40.8*** & 23.6*** & 35.0*** & 30.3*** \\
+                & (1.4) & (1.7) & (7.4) & (7.8) & (5.4) & (5.6) & (10.3) & (6.4) & (6.7) & (7.7) & (7.7) & (7.9) & (2.5) & (2.7) \\
+                & \textit{[Ref.]} & [+0.5] & [+0.8] & [-20.8**] & [-2.3] & [-9.4] & [-12.5] & [-3.4] & [-2.3] & [-6.7] & [+4.7] & [-17.2*] & [-1.0] & [-4.8] \\[5pt]
+                Mother -- Vocational & 15.9*** & 18.6*** & 1.9 & 12.6* & 11.8** & 13.2** & 3.7 & 4.8 & 10.3** & 6.3 & 6.7 & 16.7*** & 6.6*** & 3.2 \\
+                & (1.6) & (1.6) & (8.2) & (7.5) & (4.7) & (5.7) & (4.5) & (4.6) & (5.0) & (5.2) & (5.8) & (5.8) & (2.5) & (2.4) \\
+                & \textit{[Ref.]} & [+2.8] & [-14.0*] & [+10.7] & [-4.1] & [+1.4] & [-12.1**] & [+1.1] & [-5.5] & [-4.1] & [-9.2] & [+10.1] & [-9.2***] & [-3.4] \\[5pt]
+                Mother -- High school & 30.8*** & 34.0*** & 12.5 & 33.2*** & 15.4*** & 18.3*** & 12.4*** & 21.0*** & 30.7*** & 27.6*** & 13.2** & 24.5*** & 17.3*** & 15.4*** \\
+                & (1.7) & (1.7) & (10.5) & (8.6) & (5.0) & (5.7) & (4.7) & (5.9) & (4.8) & (6.8) & (6.2) & (6.4) & (2.8) & (2.9) \\
+                & \textit{[Ref.]} & [+3.2] & [-18.3*] & [+20.7] & [-15.4***] & [+2.9] & [-18.4***] & [+8.6] & [-0.1] & [-3.1] & [-17.6***] & [+11.3] & [-13.5***] & [-2.0] \\[5pt]
+                Mother -- University & 40.1*** & 40.5*** & 16.3 & 38.6*** & 21.7*** & 34.2*** & 24.5*** & 24.6*** & 39.9*** & 29.6*** & 29.9*** & 35.2*** & 24.0*** & 27.6*** \\
+                & (2.0) & (1.7) & (11.4) & (6.9) & (6.4) & (5.7) & (3.5) & (7.5) & (5.1) & (8.7) & (5.4) & (7.1) & (2.7) & (2.8) \\
+                & \textit{[Ref.]} & [+0.4] & [-23.8**] & [+22.4*] & [-18.4***] & [+12.5] & [-15.6***] & [+0.1] & [-0.2] & [-10.3] & [-10.2*] & [+5.2] & [-16.1***] & [+3.7] \\[5pt]
+                \midrule
+            \end{tabular}%
+        }
+        
+        \vspace{-4pt}
+        \footnotesize
+        \begin{tabularx}{\linewidth}{Xc Xc Xc Xc Xc Xc}
+            \multicolumn{12}{l}{\textit{Model Summary: Overall Average Treatment Effects (ATEs, pp) and Sample Sizes}} \\[3pt]
+            Father: Voc. & 11.0*** & Father: HS & 22.5*** & Father: Uni. & 34.2*** & Mother: Voc. & 13.8*** & Mother: HS & 26.6*** & Mother: Uni. & 35.5*** \\[-1pt]
+             & (1.0) &  & (1.1) &  & (0.9) &  & (0.9) &  & (1.0) &  & (1.1) \\[2pt]
+            $N$ & 23,015 & $N$ & 12,025 & $N$ & 17,302 & $N$ & 23,564 & $N$ & 14,047 & $N$ & 15,587 \\[3pt]
+            \bottomrule
+        \end{tabularx}
+
+        \vspace{4pt}
+        \begin{minipage}{\linewidth}
+            \footnotesize
+            \textit{Notes:} * $p < 0.10$, ** $p < 0.05$, *** $p < 0.01$. \\
+            Table reports Causal Forest DML GATEs in percentage points. Row 1 reports absolute effects (tested against zero); Row 2 reports standard errors in parentheses; Row 3 reports hypothesis-driven differences in square brackets \textit{[Diff.]}: Column 2 (\textit{German Girl}) tests H1; immigrant \textit{Boy} columns test H2 against German boys; immigrant \textit{Girl} columns test H3 against boys of the same origin. \\
+        \end{minipage}
+    \end{table}
+\end{landscape}
